@@ -82,6 +82,6 @@ images:
   qbittorrent: "lscr.io/linuxserver/qbittorrent:5.3.1"
   vaultwarden: "vaultwarden/server:1.37.5"
   jellyfin: "lscr.io/linuxserver/jellyfin:12.4ubu2604-ls60"
-  syncthing: "lscr.io/linuxserver/syncthing:2.1.7"
+  syncthing: "lscr.io/linuxserver/syncthing:2.2.0"
   immich-server: "ghcr.io/immich-app/immich-server:v3.4.2"
   immich-ml: "ghcr.io/immich-app/immich-machine-learning:v3.4.2"
