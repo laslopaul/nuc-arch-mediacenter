@@ -9,7 +9,7 @@ bracex==3.2.4
 cffi==2.1.1
 click==8.5.1
 cryptography==51.0.1
-filelock==4.4.2
+filelock==4.5.0
 importlib_metadata==10.2.0
 Jinja2==3.1.6
 jsonschema==4.26.0
@@ -34,5 +34,5 @@ zipp==4.1.2
 requests==2.34.2
 certifi==2026.11.20
 charset-normalizer==3.5.3
-idna==3.21
+idna==3.22
 urllib3==2.8.0
