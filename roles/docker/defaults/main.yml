@@ -80,7 +80,7 @@ docker_service_catalog:
 images:
   traefik: "traefik:v3.8.3"
   qbittorrent: "lscr.io/linuxserver/qbittorrent:5.3.1"
-  vaultwarden: "vaultwarden/server:1.37.5"
+  vaultwarden: "vaultwarden/server:1.38.0"
   jellyfin: "lscr.io/linuxserver/jellyfin:12.4ubu2604-ls60"
   syncthing: "lscr.io/linuxserver/syncthing:2.2.0"
   immich-server: "ghcr.io/immich-app/immich-server:v3.4.3"
