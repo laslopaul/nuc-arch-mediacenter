@@ -3,7 +3,7 @@ ansible-compat==26.11.1
 # Python 3.15 support requires the dataclasses patch fix in this release candidate.
 ansible-core==2.22.1
 ansible-lint==26.11.1
-attrs==26.1.0
+attrs==26.2.0
 black==26.12.0
 bracex==3.4
 cffi==2.1.1
@@ -17,18 +17,18 @@ jsonschema-specifications==2025.9.1
 MarkupSafe==3.0.4
 mypy_extensions==1.2.0
 packaging==26.4
-passlib==1.9.6
+passlib==1.10.0
 pathspec==1.1.1
 platformdirs==4.16.0
-pycparser==3.12
+pycparser==3.13
 pytokens==0.4.1
 PyYAML==6.0.5
 referencing==0.37.0
 resolvelib==1.2.1
-rpds-py==2026.9.1
+rpds-py==2026.12.2
 ruamel.yaml==0.19.1
 subprocess-tee==0.4.2
-wcmatch==13.0.2
+wcmatch==13.0.3
 yamllint==1.38.0
 zipp==4.1.2
 requests==2.34.2
